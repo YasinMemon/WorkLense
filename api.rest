@@ -1,0 +1,6 @@
+POST http://localhost:3000/api/generateReport
+Content-Type: application/json
+
+{
+  "text": "modified event module ui and fixed toast error and added forms"
+}
